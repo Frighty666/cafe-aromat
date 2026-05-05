@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>О кафе «Аромат»</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header><div class="logo">Аромат</div>
+    <nav><div class="cart-icon" onclick="openCart()">
+    🛒
+    <span class="cart-count" id="cartCount">0</span>
+</div>
+        <ul>
+            <li><a href="index.html" class="active">Главная</a></li>
+            <li><a href="menu.html">Меню</a></li>
+            <li><a href="gallery.html">Галерея</a></li>
+            <li><a href="about.html">О нас</a></li>
+            <li><a href="contacts.html">Контакты</a></li>
+            <li><a href="reserve.html" class="btn-reserve-nav">Забронировать</a></li>
+        </ul>
+    </nav>
+    <div class="menu-toggle" id="menu-toggle">☰</div></header>
+
+<main>
+    <section class="about-section">
+        <h2>О нас</h2>
+        <p>«Аромат» – это маленькая кофейня, открывшаяся в 2023 году с любовью к свежему кофе и домашней выпечке. Мы верим, что хорошее утро начинается с чашки ароматного напитка и тёплой улыбки бариста. Все наши десерты и завтраки готовятся вручную каждое утро, а кофейные зерна мы отбираем вместе с лучшими обжарщиками региона.</p>
+        <p>В меню вы найдёте как классические позиции, так и сезонные новинки. Мы стараемся создать пространство, в котором хочется задержаться – с книгой, ноутбуком или друзьями.</p>
+    </section>
+</main>
+
+<footer><p>© 2026 Кафе «Аромат». Все права защищены.</p>
+    <p>ул. Красная, 15, Краснодар | тел. +7 (861) 123-45-67</p></footer>
+
+<script src="script.js"></script>
+</body><div class="cart-modal" id="cartModal">
+    <div class="cart-content">
+        <span class="cart-close" onclick="closeCart()">&times;</span>
+        <h2>Ваш заказ</h2>
+        <div id="cartItemsContainer"></div>
+        <div class="cart-total">Итого: <span id="cartTotal">0</span> ₽</div>
+        <button class="btn-checkout" onclick="checkout()">Оформить заказ</button>
+    </div>
+</div>
+</html>

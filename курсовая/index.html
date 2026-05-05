@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кафе «Аромат» – уютная кофейня в центре</title>
+    <meta name="description" content="Кафе Аромат в Краснодаре. Свежие завтраки, авторский кофе и тёплая атмосфера. Меню, галерея, бронь столика.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">Аромат</div>
+    <nav>
+        <ul>
+            <li><a href="index.html" class="active">Главная</a></li>
+            <li><a href="menu.html">Меню</a></li>
+            <li><a href="gallery.html">Галерея</a></li>
+            <li><a href="about.html">О нас</a></li>
+            <li><a href="contacts.html">Контакты</a></li>
+            <li><a href="reserve.html" class="btn-reserve-nav">Забронировать</a></li>
+        </ul>
+    </nav>
+    <div class="menu-toggle" id="menu-toggle">☰</div>
+</header>
+
+<main>
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Добро пожаловать в «Аромат»</h1>
+            <p>Авторский кофе, десерты ручной работы и завтраки весь день</p>
+            <a href="menu.html" class="btn">Посмотреть меню</a>
+            <a href="reserve.html" class="btn btn-outline">Забронировать столик</a>
+        </div>
+    </section>
+
+    <section class="advantages">
+        <div class="adv-item">
+            <img src="images/icon-coffee.png" alt="">
+            <h3>Свежеобжаренное зерно</h3>
+            <p>Мы сами отбираем и обжариваем кофейные зерна каждую неделю</p>
+        </div>
+        <div class="adv-item">
+            <img src="images/icon-bake.png" alt="">
+            <h3>Выпечка дня</h3>
+            <p>Круассаны, чизкейки и тарты готовятся каждое утро</p>
+        </div>
+        <div class="adv-item">
+            <img src="images/icon-interior.png" alt="">
+            <h3>Уютный интерьер</h3>
+            <p>Мягкий свет, зелень и тихая музыка для вашего комфорта</p>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 Кафе «Аромат». Все права защищены.</p>
+    <p>ул. Красная, 15, Краснодар | тел. +7 (861) 123-45-67</p>
+</footer>
+
+<script src="script.js"></script>
+</body><div class="cart-modal" id="cartModal">
+    <div class="cart-content">
+        <span class="cart-close" onclick="closeCart()">&times;</span>
+        <h2>Ваш заказ</h2>
+        <div id="cartItemsContainer"></div>
+        <div class="cart-total">Итого: <span id="cartTotal">0</span> ₽</div>
+        <button class="btn-checkout" onclick="checkout()">Оформить заказ</button>
+    </div>
+</div>
+</html>

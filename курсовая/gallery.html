@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Галерея кафе «Аромат»</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header><div class="logo">Аромат</div>
+    <nav><div class="cart-icon" onclick="openCart()">
+    🛒
+    <span class="cart-count" id="cartCount">0</span>
+</div>
+        <ul>
+            <li><a href="index.html" class="active">Главная</a></li>
+            <li><a href="menu.html">Меню</a></li>
+            <li><a href="gallery.html">Галерея</a></li>
+            <li><a href="about.html">О нас</a></li>
+            <li><a href="contacts.html">Контакты</a></li>
+            <li><a href="reserve.html" class="btn-reserve-nav">Забронировать</a></li>
+        </ul>
+    </nav>
+    <div class="menu-toggle" id="menu-toggle">☰</div></header>
+
+<main>
+    <h2 class="section-title">Галерея</h2>
+    <div class="gallery-grid">
+        <img src="https://avatars.mds.yandex.net/i?id=8075aea9f8978b4172814ee2c306a4fed4a6d7d5-12498226-images-thumbs&n=13" alt="Уютный зал с мягкими диванами" onclic onclick="openModal('images/interior1.jpg')">
+        <img src="https://metallo-obrabotka24.ru/wp-content/uploads/2020/02/barnye-svetilniki-v-stile-loft3.jpg" alt="Барная стойка и кофемашина" onclick="openModal('images/interior2.jpg')">
+        <img src="https://avatars.mds.yandex.net/i?id=85d4fb66d2137a2145fb682608044df9_l-6295814-images-thumbs&n=13" alt="Авторский десерт с ягодами" onclick="openModal('images/food1.jpg')">
+        <img src="https://53a7276f-d68f-462e-a2bf-df223e005be4.selstorage.ru/uploads/media/photo/5520487/круассан_с_лососем.webp" alt="Блюдо дня" onclick="openModal('images/food2.jpg')">
+    </div>
+</main>
+
+<footer><p>© 2026 Кафе «Аромат». Все права защищены.</p>
+    <p>ул. Красная, 15, Краснодар | тел. +7 (861) 123-45-67</p></footer>
+
+<script src="script.js"></script>
+</body><div class="cart-modal" id="cartModal">
+    <div class="cart-content">
+        <span class="cart-close" onclick="closeCart()">&times;</span>
+        <h2>Ваш заказ</h2>
+        <div id="cartItemsContainer"></div>
+        <div class="cart-total">Итого: <span id="cartTotal">0</span> ₽</div>
+        <button class="btn-checkout" onclick="checkout()">Оформить заказ</button>
+    </div>
+</div>
+</html>

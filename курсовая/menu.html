@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Меню кафе «Аромат»</title>
+    <meta name="description" content="Меню кафе Аромат: кофе, чай, десерты, завтраки. Цены и фото блюд.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">Аромат</div>
+    <nav><div class="cart-icon" onclick="openCart()">
+    🛒
+    <span class="cart-count" id="cartCount">0</span>
+</div>
+        <header>
+    <div class="logo">Аромат</div>
+    <nav>
+        <ul>
+            <li><a href="index.html" class="active">Главная</a></li>
+            <li><a href="menu.html">Меню</a></li>
+            <li><a href="gallery.html">Галерея</a></li>
+            <li><a href="about.html">О нас</a></li>
+            <li><a href="contacts.html">Контакты</a></li>
+            <li><a href="reserve.html" class="btn-reserve-nav">Забронировать</a></li>
+        </ul>
+    </nav>
+    <div class="menu-toggle" id="menu-toggle">☰</div>
+</header>
+    </nav>
+</header>
+
+<main>
+    <h2 class="section-title">Меню</h2>
+
+    <div class="menu-category">
+        <h3>Кофе и чай</h3>
+        <div class="menu-grid">
+            <div class="menu-item" onclick="openModal('images/cappuccino.jpg')">
+                <img src="https://avatars.mds.yandex.net/i?id=6355b898a31d5ca012b4ba586e9418192e5fa3ab-16545906-images-thumbs&n=13" alt="Капучино с бархатной пенкой">
+                <div class="desc">
+                    <strong>Капучино</strong>
+        <p>Классический итальянский кофе с молочной пенкой</p>
+        <span class="price">250 ₽</span>
+        <button class="btn-add" onclick="addToCart('Капучино', 250)">Добавить</button>
+    </div>
+            </div>
+            <div class="menu-item" onclick="openModal('images/latte.jpg')">
+                <img src="https://img.povar.ru/main-micro/88/73/c0/27/vanilnii_latte-645352.JPG" alt="Латте с корицей">
+                <div class="desc">
+                    <strong>Латте</strong>
+                    <p>Нежный кофе с большим количеством молока и корицей</p>
+                    <span class="price">270 ₽</span>
+                    <button class="btn-add" onclick="event.stopPropagation(); addToCart('Латте', 270)">Добавить</button>
+                </div>
+            </div>
+            <div class="menu-item" onclick="openModal('images/tea.jpg')">
+                <img src="https://avatars.mds.yandex.net/get-vertis-journal/3911415/b6d1f5c9-3ade-49f7-8389-69565fde52df.jpeg/1600x1600" alt="Чай с облепихой">
+                <div class="desc">
+                    <strong>Облепиховый чай</strong>
+                    <p>Согревающий чай с облепихой, мёдом и имбирём</p>
+                    <span class="price">300 ₽</span>
+                    <button class="btn-add" onclick="event.stopPropagation(); addToCart('Облепиховый чай', 300)">Добавить</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="menu-category">
+        <h3>Десерты</h3>
+        <div class="menu-grid">
+            <div class="menu-item" onclick="openModal('images/cheesecake.jpg')">
+                <img src="https://images.news.ru/2025/10/14/GhxBg56oEXKbY14niYdgO7iYpx1w8k2CaAR81Iac_780.png" alt="Чизкейк Нью-Йорк">
+                <div class="desc">
+                     <strong>Чизкейк Нью-Йорк</strong>
+                    <p>Классический сливочный чизкейк на песочной основе</p>
+                    <span class="price">320 ₽</span>
+                    <button class="btn-add" onclick="event.stopPropagation(); addToCart('Чизкейк Нью-Йорк', 320)">Добавить</button>
+                </div>
+            </div>
+            <div class="menu-item" onclick="openModal('images/muffin.jpg')">
+                <img src="https://images.news.ru/photo/f20413d0-10a0-11f0-ab5a-ac1f6bad3ff4_780.jpg" alt="Шоколадный маффин">
+                <div class="desc">
+                    <strong>Шоколадный маффин</strong>
+                    <p>Влажный бисквит с кусочками бельгийского шоколада</p>
+                    <span class="price">180 ₽</span>
+                    <button class="btn-add" onclick="event.stopPropagation(); addToCart('Шоколадный маффин', 180)">Добавить</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+
+<footer><p>© 2026 Кафе «Аромат». Все права защищены.</p>
+    <p>ул. Красная, 15, Краснодар | тел. +7 (861) 123-45-67</p></footer>
+
+<!-- Модальное окно для увеличенных фото -->
+<div class="modal" id="imageModal">
+    <span class="modal-close" onclick="closeModal()">&times;</span>
+    <img src="" alt="Увеличенное фото" id="modalImg">
+</div>
+
+<!-- Модальное окно корзины -->
+<div class="cart-modal" id="cartModal">
+    <div class="cart-content">
+        <span class="cart-close" onclick="closeCart()">&times;</span>
+        <h2>Ваш заказ</h2>
+        <div id="cartItemsContainer"></div>
+        <div class="cart-total">Итого: <span id="cartTotal">0</span> ₽</div>
+        <button class="btn-checkout" onclick="checkout()">Оформить заказ</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
